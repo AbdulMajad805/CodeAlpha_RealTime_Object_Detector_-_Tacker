@@ -36,8 +36,8 @@ A real-time object detection and tracking web app built with **YOLOv8**, **DeepS
 
 ```bash
 # 1. Clone the repo
-git clone https://github.com/YOUR_USERNAME/YOUR_REPO
-cd YOUR_REPO
+git clone https://github.com/AbdulMajad805/CodeAlpha_RealTime_Object_Detector_-_Tacker
+cd CodeAlpha_RealTime_Object_Detector_-_Tacker
 
 # 2. Install dependencies
 pip install -r requirements.txt
